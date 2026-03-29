@@ -1,0 +1,18 @@
+{
+  "Isolation Forest": {
+    "balanced_accuracy": 0.7861,
+    "f1": 0.4968,
+    "precision": 0.4382,
+    "recall": 0.5735,
+    "train_time_sec": 0.87
+  },
+  "XGBoost": {
+    "auroc": 0.9699,
+    "avg_precision": 0.3672,
+    "balanced_accuracy": 0.5955,
+    "f1": 0.3023,
+    "precision": 0.7222,
+    "recall": 0.1912,
+    "train_time_sec": 1.46
+  }
+}
